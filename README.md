@@ -41,4 +41,4 @@ To iteratively generate assemblies using IDfRA, run:
 python run_idfra_pipeline.py
 ```
 
-Results and GPT interactions are stored in directory ```gpt_caching/<target structure name>``` - with JSON-formatted generated assembly plans for each iteration stored inside this directory at ```/<initial/replan_assembly>_<iteration number>/position_plan.json``` 
+Generated assembly plans, images, and GPT interactions are stored in directory ```./gpt_caching/<target structure name>``` - with the final assembly saved in ```./gpt_caching/<target structure name>/best_assembly/``` . Plans for each iteration are stored in ```./gpt_caching/<target structure name>/<initial/replan_assembly>_<iteration number>/position_plan.json``` 
