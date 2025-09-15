@@ -1,0 +1,14 @@
+<?xml version="1.0" ?>
+<robot name="visual_suction_cup">
+  <link name="suction_cup">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.005" length="0.155"/>
+      </geometry>
+      <material name="dark_grey">
+        <color rgba="0.3 0.3 0.3 1"/>
+      </material>
+    </visual>
+  </link>
+</robot>
